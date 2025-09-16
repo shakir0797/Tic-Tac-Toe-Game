@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="tic-tac-toe-style.css">
+</head>
+<body>
+    <div class="title">Tic Tac Toe</div>
+    <div class="guidance-1">Please provide names for players or use default names.</div>
+    <div class='player1-info'>Name for Player 1<input class='input-p1' placeholder="Player 1"></div>
+    <div class="player2-info"> Name for Player 2<input class='input-p2' placeholder="Player 2"></div>
+    <button class="start-button">Start</button>
+    <button class="autoplay-button" style="
+    padding: 10px 35px;
+    display: inline-block; 
+    margin-left: 015px; 
+    ">Vs Computer</button>
+
+  <div class="game">
+    <div class="region">
+      <div class="js-region-11 regions" id="11"></div>
+      <div class="js-region-12 regions" id="12"></div>
+      <div class="js-region-13 regions" id="13"></div>
+      <div class="js-region-21 regions" id="21"></div>
+      <div class="js-region-22 regions" id="22"></div>
+      <div class="js-region-23 regions" id="23"></div>
+      <div class="js-region-31 regions" id="31"></div>
+      <div class="js-region-32 regions" id="32"></div>
+      <div class="js-region-33 regions" id="33"></div>
+    </div>
+  </div>
+  <div class="scorecard">
+    <div class="score">
+      <div class="p1" style="border-right: none">
+        <div style="margin: 5px 5px">Player 1</div>
+        <div>Wins: 0</div>
+      </div>
+      <div class="turn" style="border-right: none; padding-top: 20px">Player1's turn</div>
+      <div class="p2">
+        <div style="margin: 5px 5px">Player 2</div>
+        <div>Wins: 0</div>
+      </div>
+    </div>    
+  </div>
+
+  <script src = 'tic-tac-toe.js'>
+  </script>
+</body>
+</html>

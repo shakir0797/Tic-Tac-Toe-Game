@@ -1,0 +1,101 @@
+  
+  html {
+    background-color: rgb(25,25,25);
+    border: 2px solid rgb(62,76,117);
+  }
+
+  body {
+    font-family: Arial;
+    color: black;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-bottom: none;
+    padding-bottom: 10px;
+    
+  }
+
+  .title{
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 350px;
+    margin-bottom: 20px;
+  }
+
+  .guidance-1 {
+    color: white;
+    margin-left: 225px;
+    margin-bottom: 15px;
+  }
+
+  .player1-info, .player2-info {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+    margin-left: 264px;
+  }
+
+  .start-button, .autoplay-button {
+    color: white;
+    background-color:   rgb(46, 61, 109);
+    border: none;
+    color: white;
+    padding: 10px 70px;
+    border-radius: 10px;
+    font-size: 17px; 
+    margin-left: 240px;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: opacity .15s;
+  }
+
+  .start-button:active, .autoplay-button:active {
+    opacity: 0.4;
+  }
+
+  .input-p1,.input-p2 {
+    margin-left: 20px;
+    height: 20px;
+    width: 150px;
+    padding: 5px 8px;
+  }
+
+  .game {
+    margin-top: 35px;
+    margin-left: 317px;
+    margin-bottom: 22px;
+  }
+
+  .region {
+    display: grid;
+    grid-template-columns: 70px 70px 70px;
+    grid-template-rows: 70px 70px 70px;
+    column-gap: 4px;
+    row-gap: 4px;
+  }
+
+  .regions {
+    background-color: rgb(99,110,143);
+    padding: 15px 15px;
+    padding-left: 18px;
+    font-size: 40px;
+    font-weight: 700;
+    cursor: pointer;
+    color: white;
+  }
+
+  .scorecard {
+    margin-left: 110px;
+  }
+
+  .score {
+    display: grid;
+    grid-template-columns: 210px 210px 210px;
+  }
+
+   .p1,.p2,.turn {
+    border: 1.5px solid rgb(62,76,117);
+    padding: 10px 10px;
+    text-align: center;
+    color: white;
+  }
